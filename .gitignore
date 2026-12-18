@@ -1,0 +1,12 @@
+.DS_Store
+*.mp4
+*.mov
+*.aep
+*.wav
+*.otf
+*.ttf
+*.zip
+.env
+.env.*
+__pycache__/
+node_modules/

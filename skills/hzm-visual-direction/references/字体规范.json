@@ -1,0 +1,113 @@
+{
+  "schema": "type-proof/2",
+  "status": "confirmed",
+  "confirmedAt": "2026-12-17T21:16:38+08:00",
+  "origin": "作者在对话中确认",
+  "roles": [
+    {
+      "role": "title",
+      "group": "zh",
+      "label": "主要中文",
+      "family": "HouZunSongTi",
+      "name": "猴尊宋体",
+      "postscript": "HouZunSongTi",
+      "usage": "保持原字形比例，不拉伸"
+    },
+    {
+      "role": "accent",
+      "group": "zh",
+      "label": "辅助 1",
+      "family": "寒蝉云墨黑Compact",
+      "name": "寒蝉云墨黑CompactRegular",
+      "postscript": "ChillYunmoGothicCompactRegular",
+      "usage": "仅允许加粗，保持原字形比例"
+    },
+    {
+      "role": "caption",
+      "group": "zh",
+      "label": "辅助 2",
+      "family": "Glow Sans SC",
+      "name": "未来荧黑 Normal Thin",
+      "postscript": "GlowSansSC-Normal-Thin",
+      "usage": "仅用于小字"
+    },
+    {
+      "role": "display",
+      "group": "en",
+      "label": "大写",
+      "family": "DIN Condensed",
+      "name": "DIN Condensed Bold",
+      "postscript": "DINCondensed-Bold",
+      "usage": "与数字共用，允许手动拉宽"
+    },
+    {
+      "role": "detail",
+      "group": "en",
+      "label": "小写",
+      "family": "Didot",
+      "name": "Didot Italic",
+      "postscript": "Didot-Italic",
+      "usage": "使用原生斜体"
+    },
+    {
+      "role": "figure",
+      "group": "num",
+      "label": "数字",
+      "family": "DIN Condensed",
+      "name": "DIN Condensed Bold",
+      "postscript": "DINCondensed-Bold",
+      "usage": "与大写英文共用，允许手动拉宽"
+    }
+  ],
+  "allowedPostScript": {
+    "zh": [
+      "HouZunSongTi",
+      "ChillYunmoGothicCompactRegular",
+      "GlowSansSC-Normal-Thin"
+    ],
+    "en": [
+      "DINCondensed-Bold",
+      "Didot-Italic"
+    ],
+    "num": [
+      "DINCondensed-Bold"
+    ]
+  },
+  "fontPolicies": {
+    "HouZunSongTi": {
+      "manualWidenOnly": false,
+      "allowExtraWeight": false,
+      "smallOnly": false
+    },
+    "ChillYunmoGothicCompactRegular": {
+      "manualWidenOnly": false,
+      "allowExtraWeight": true,
+      "smallOnly": false
+    },
+    "GlowSansSC-Normal-Thin": {
+      "manualWidenOnly": false,
+      "allowExtraWeight": false,
+      "smallOnly": true
+    },
+    "DINCondensed-Bold": {
+      "manualWidenOnly": true,
+      "allowExtraWeight": false,
+      "smallOnly": false
+    },
+    "Didot-Italic": {
+      "manualWidenOnly": false,
+      "allowExtraWeight": false,
+      "smallOnly": false
+    }
+  },
+  "sharedRoles": [
+    [
+      "display",
+      "figure"
+    ]
+  ],
+  "smallOnlyRoles": [
+    "caption"
+  ],
+  "scope": "主画面设计用字。品牌原标、原始素材内的字和单独制作的字幕不在此清单内。"
+}
