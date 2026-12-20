@@ -2,7 +2,7 @@
 
 为 AI 科普视频做视觉设计和审片。把同一句话做成几种讲法，保住已经打动人的段落，再把前后镜头放在一起判断。
 
-[视觉导演 Skill](skills/hzm-visual-direction/SKILL.md) · [创作 SOP](skills/hzm-visual-direction/SOP.md) · [两组改稿对照](skills/hzm-visual-direction/references/两处衔接.md) · [五款字](skills/hzm-visual-direction/references/字体规范.md)
+[视觉导演 Skill](skills/hzm-visual-direction/SKILL.md) · [创作 SOP](skills/hzm-visual-direction/SOP.md) · [两组改稿对照](skills/hzm-visual-direction/references/两处衔接.md) · [棋盘开场的三帧](skills/hzm-visual-direction/references/只差一格.md) · [五款字](skills/hzm-visual-direction/references/字体规范.md)
 
 ![同一条终点线如何先拦下赛马，后截断石像与文字](skills/hzm-visual-direction/references/两组镜头/14_新.jpg)
 
